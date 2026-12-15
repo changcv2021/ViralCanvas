@@ -2,7 +2,9 @@
 
 ViralCanvas encodes DNA and RNA sequences as 512 × 512 RGB images. **S1** extracts sequence features, **S2** learns to render them, and **S3** adds supervision from annotated coding sequences (CDSs). The images represent learned features. Their shapes and colors do not establish physical viral morphology.
 
-[How we trained ViralCanvas](#how-we-trained-viralcanvas) · [Render an example](#render-an-image) · [Compare S2 and S3 images](#read-a-frozen-image-pair) · [ViralVis-Bench](https://huggingface.co/datasets/benchmarkanon/ViralVis-Bench/tree/63860b7344109896c4b1d4ded51763a8ecc900d0)
+**View S2 and S3 results online** · [8K test images](https://huggingface.co/datasets/benchmarkanon/ViralVis-Bench/viewer/windows_8k/test) · [Single-CDS test images](https://huggingface.co/datasets/benchmarkanon/ViralVis-Bench/viewer/single_cds/test)
+
+[Model weights](#model-weights) · [Training](#how-we-trained-viralcanvas) · [All image splits](#visual-results) · [Render an example](#render-an-image) · [Dataset files](https://huggingface.co/datasets/benchmarkanon/ViralVis-Bench/tree/63860b7344109896c4b1d4ded51763a8ecc900d0)
 
 ## Model weights
 
@@ -62,7 +64,18 @@ The reader used the semantic weights immediately. We increased the three generat
 
 You can compare the published image pairs without a GPU, render the bundled example with either generator, and reuse the [evaluation metrics](viralcanvas/metrics.py). The renderer accepts precomputed conditioning tensors and cannot directly process raw sequences. The training description documents the paper runs. The release excludes the training entry points, training-only readers and heads, optimizer states and full training corpus.
 
-## Read a frozen image pair
+## Visual results
+
+Open a split below to compare the **S2** and **S3** renderings of the same input in your browser. Each row contains two 512 × 512 images generated with seed 101. Look for the `s2_image` and `s3_image` columns. The viewer is public and requires no model download.
+
+| Input | Test | Probe dev | Probe train |
+| --- | ---: | ---: | ---: |
+| 8K genome-context windows | [16,412 pairs](https://huggingface.co/datasets/benchmarkanon/ViralVis-Bench/viewer/windows_8k/test) | [500 pairs](https://huggingface.co/datasets/benchmarkanon/ViralVis-Bench/viewer/windows_8k/probe_dev) | [3,000 pairs](https://huggingface.co/datasets/benchmarkanon/ViralVis-Bench/viewer/windows_8k/probe_train) |
+| Single CDS | [3,318 pairs](https://huggingface.co/datasets/benchmarkanon/ViralVis-Bench/viewer/single_cds/test) | [500 pairs](https://huggingface.co/datasets/benchmarkanon/ViralVis-Bench/viewer/single_cds/probe_dev) | [1,500 pairs](https://huggingface.co/datasets/benchmarkanon/ViralVis-Bench/viewer/single_cds/probe_train) |
+
+The Single-CDS test viewer combines 3,000 Panel B test inputs and 352 Panel A tree leaves. The 34 inputs shared by both panels appear once. S1 provides sequence features, so the image comparison starts at S2.
+
+### Read a frozen image pair
 
 ```python
 from datasets import load_dataset
