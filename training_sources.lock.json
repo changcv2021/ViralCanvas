@@ -1,0 +1,453 @@
+{
+  "scope": "Upstream files for the six nucleotide sampling sources, the accompanying references listed here, and the frozen benchmark annotations. Metadata only. Digests identify the historical input bytes. Service URLs can change independently of recorded release identifiers.",
+  "files": [
+    {
+      "source": "openvirus_raw",
+      "snapshot": "e0257db24076f099ecdb3400b23b5af6d56f377a",
+      "role": "nucleotide corpus",
+      "file": "LucaGroup-LucaVirus-OpenVirus-Gene-RawData.tar.gz",
+      "url": "https://huggingface.co/datasets/LucaGroup/LucaVirus-OpenVirus-Gene-RawData/resolve/e0257db24076f099ecdb3400b23b5af6d56f377a/LucaGroup-LucaVirus-OpenVirus-Gene-RawData.tar.gz",
+      "bytes": 10915499490,
+      "sha256": "74a81f270eafc315831eb4f277be87289f5bd5dc387ce6a1359d35aed430c181",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "inphared2",
+      "snapshot": "GenomesDB_Aug_2026",
+      "role": "nucleotide and annotation archive",
+      "file": "GenomesDB_Aug_2026.tar.gz",
+      "url": "https://millardlab-inphared.s3.climb.ac.uk/2026/GenomesDB_Aug_2026.tar.gz",
+      "bytes": 9627486428,
+      "sha256": "88bb475b792c28c6256c56a3fc60a48b2bcabfbaccea068ebdf8c7b890a4f543",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "openvirus_gene",
+      "snapshot": "66eea0489dda48db45cdb68f55261c9ee30c5a9b",
+      "role": "nucleotide corpus",
+      "file": "LucaGroup-LucaVirus-OpenVirus-Gene.tar.gz",
+      "url": "https://huggingface.co/datasets/LucaGroup/LucaVirus-OpenVirus-Gene/resolve/66eea0489dda48db45cdb68f55261c9ee30c5a9b/LucaGroup-LucaVirus-OpenVirus-Gene.tar.gz",
+      "bytes": 7520823139,
+      "sha256": "7ec5bbbd5d448f635fb34317f6ee6fc83b1e94b845ab8dd373498c27391f1d61",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "openvirus_prot",
+      "snapshot": "431143e4463b64fecc4d4f4c0e73cc6e01170fa6",
+      "role": "auxiliary protein archive, excluded from nucleotide sampler",
+      "file": "LucaGroup-LucaVirus-OpenVirus-Prot.tar.gz",
+      "url": "https://huggingface.co/datasets/LucaGroup/LucaVirus-OpenVirus-Prot/resolve/431143e4463b64fecc4d4f4c0e73cc6e01170fa6/LucaGroup-LucaVirus-OpenVirus-Prot.tar.gz",
+      "bytes": 1060392905,
+      "sha256": "a4722de665d01dee150d27191692d69451a093b27ef918a088681ba575b31818",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "ncbi_refseq",
+      "snapshot": "release237_20260904",
+      "role": "nucleotide corpus",
+      "file": "viral.1.1.genomic.fna.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/refseq/release/viral/viral.1.1.genomic.fna.gz",
+      "bytes": 178194466,
+      "sha256": "ca078cd39bd1a119b7453fadf141b7ecd640f353e4b8398584c6a5b85d1a6aa2",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "ncbi_refseq",
+      "snapshot": "release237_20260904",
+      "role": "reference annotation or translation",
+      "file": "viral.1.genomic.gbff.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/refseq/release/viral/viral.1.genomic.gbff.gz",
+      "bytes": 455739627,
+      "sha256": "1a4c4faf3381459005196c430db1ec0d145be628aac8ca0cae98d4f7928e3ee3",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "ncbi_refseq",
+      "snapshot": "release237_20260904",
+      "role": "reference annotation or translation",
+      "file": "viral.1.protein.faa.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/refseq/release/viral/viral.1.protein.faa.gz",
+      "bytes": 107327224,
+      "sha256": "31c0a2a7c56141fa224ce3d6a5393eee438e1e75653e18395f082191924b299d",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phrogs",
+      "snapshot": "annot_v4_faa_20210310_retrieved_20261010",
+      "role": "S3 and benchmark annotation",
+      "file": "phrog_annot_v4.tsv",
+      "url": "https://phrogs.lmge.uca.fr/downloads_from_website/phrog_annot_v4.tsv",
+      "bytes": 3831481,
+      "sha256": "502f96101597c21133bcce5711803e0b95e0c162cd4e86425c352549bd95e8c2",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phrogs",
+      "snapshot": "annot_v4_faa_20210310_retrieved_20261010",
+      "role": "S3 and benchmark annotation",
+      "file": "FAA_phrog.tar.gz",
+      "url": "https://phrogs.lmge.uca.fr/downloads_from_website/FAA_phrog.tar.gz",
+      "bytes": 55485003,
+      "sha256": "38788519f18bba421e0d3542e7fead73bfa41ed2267020c33c81a05e1c453098",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "ictv",
+      "snapshot": "MSL41_v1_VMR_20260729",
+      "role": "benchmark taxonomy",
+      "file": "VMR_MSL41.v1.20260729.xlsx",
+      "url": "https://ictv.global/sites/default/files/VMR/VMR_MSL41.v1.20260729.xlsx",
+      "bytes": 3879426,
+      "sha256": "b79b5d82a1b3b8e9dd5e19afe8fe1a8f441267474918a7cefa8ae4913adf45bb",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "ictv",
+      "snapshot": "MSL41_v1_VMR_20260729",
+      "role": "benchmark taxonomy",
+      "file": "ICTV_Master_Species_List_2025_MSL41.v1.xlsx",
+      "url": "https://ictv.global/sites/default/files/MSL/ICTV_Master_Species_List_2025_MSL41.v1.xlsx",
+      "bytes": 1803176,
+      "sha256": "9d262d7864f1f619445a897ae568718ed15b1309c8f0c157a12fd7fb9fd07801",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "metavr",
+      "snapshot": "nersc_20261010",
+      "role": "nucleotide corpus",
+      "file": "METAVR.fna.bgz",
+      "url": "https://portal.nersc.gov/cfs/m342/METAVR/METAVR.fna.bgz",
+      "bytes": 71552362108,
+      "sha256": "6a636c69865245eeac2b1157895b73b75c0e81e7bb030cec62f0b6a645f4d740",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "metavr",
+      "snapshot": "nersc_20261010",
+      "role": "source metadata",
+      "file": "METAVR_main_table.parquet",
+      "url": "https://portal.nersc.gov/cfs/m342/METAVR/METAVR_main_table.parquet",
+      "bytes": 1087432195,
+      "sha256": "b1260bd415f0d09503e6e8c36c9f773b0c4411f53aecec449d6ed7db8e87dfb7",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phagescope_baps",
+      "snapshot": "official_download_page_20261010",
+      "role": "nucleotide corpus",
+      "file": "BAPS.tar.gz",
+      "url": "https://phageapi.deepomics.org/download/phage/fasta/?datasource=BAPS",
+      "bytes": 239663861,
+      "sha256": "4c2f92ba165935aabf1cecb146843077f838255a91867af1e992dc94fb25452b",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phagescope_chvd",
+      "snapshot": "official_download_page_20261010",
+      "role": "nucleotide corpus",
+      "file": "CHVD.tar.gz",
+      "url": "https://phageapi.deepomics.org/download/phage/fasta/?datasource=CHVD",
+      "bytes": 416933070,
+      "sha256": "b566540c3a58de086ff3fda4cffc493f9535010a724fc0a473c634b7fd4116f5",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phagescope_ddbj",
+      "snapshot": "official_download_page_20261010",
+      "role": "nucleotide corpus",
+      "file": "DDBJ.tar.gz",
+      "url": "https://phageapi.deepomics.org/download/phage/fasta/?datasource=DDBJ",
+      "bytes": 3720093,
+      "sha256": "f2aaecdfe1b1964cd45e0a24202ab1e8747d2aeddc9c98aebf8d195381e4ff1a",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phagescope_elgv",
+      "snapshot": "official_download_page_20261010",
+      "role": "nucleotide corpus",
+      "file": "ELGV.tar.gz",
+      "url": "https://phageapi.deepomics.org/download/phage/fasta/?datasource=ELGV",
+      "bytes": 246251402,
+      "sha256": "125115008de2413205e7f1b7c1a728e552bc44af96d533dfad5c646be914f6ad",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phagescope_embl",
+      "snapshot": "official_download_page_20261010",
+      "role": "nucleotide corpus",
+      "file": "EMBL.tar.gz",
+      "url": "https://phageapi.deepomics.org/download/phage/fasta/?datasource=EMBL",
+      "bytes": 2686303,
+      "sha256": "a568ae5a9579b8d7ed0847de8a4bd417f7527fce21a3b684946999225592e069",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phagescope_gov2",
+      "snapshot": "official_download_page_20261010",
+      "role": "nucleotide corpus",
+      "file": "GOV2.tar.gz",
+      "url": "https://phageapi.deepomics.org/download/phage/fasta/?datasource=GOV2",
+      "bytes": 1174374211,
+      "sha256": "e4e0b01151780640681dea85288c20e4e9332a0d4349f7883f847a21b7b7d664",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phagescope_gpd",
+      "snapshot": "official_download_page_20261010",
+      "role": "nucleotide corpus",
+      "file": "GPD.tar.gz",
+      "url": "https://phageapi.deepomics.org/download/phage/fasta/?datasource=GPD",
+      "bytes": 1659919268,
+      "sha256": "5b4d1a9ea438882acd5205b9b067cf54fc9c8d240490810c16a7dfdca35bc06b",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phagescope_gsv",
+      "snapshot": "official_download_page_20261010",
+      "role": "nucleotide corpus",
+      "file": "GSV.tar.gz",
+      "url": "https://phageapi.deepomics.org/download/phage/fasta/?datasource=GSV",
+      "bytes": 68077383,
+      "sha256": "b05ad49b61e35d287b7cb9fa02600060bebbe149dbbee3718be5f9904b46c58b",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phagescope_gvd",
+      "snapshot": "official_download_page_20261010",
+      "role": "nucleotide corpus",
+      "file": "GVD.tar.gz",
+      "url": "https://phageapi.deepomics.org/download/phage/fasta/?datasource=GVD",
+      "bytes": 179324341,
+      "sha256": "1607a16a9eddb9c7410e14533f995ed872ef29c60073e6383f56c048a70dd6f4",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phagescope_genbank",
+      "snapshot": "official_download_page_20261010",
+      "role": "nucleotide corpus",
+      "file": "Genbank.tar.gz",
+      "url": "https://phageapi.deepomics.org/download/phage/fasta/?datasource=Genbank",
+      "bytes": 46167331,
+      "sha256": "0cc3cc510ccb29fccefd28799b056ba6db125ce39d7e7014daf6c57897f31caf",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phagescope_hpgc",
+      "snapshot": "official_download_page_20261010",
+      "role": "nucleotide corpus",
+      "file": "HPGC.tar.gz",
+      "url": "https://phageapi.deepomics.org/download/phage/fasta/?datasource=HPGC",
+      "bytes": 316242518,
+      "sha256": "6c5884c0d42085f7c27aa4c31eb62179da6b240ffe35055a53772b0871f5de78",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phagescope_igvd",
+      "snapshot": "official_download_page_20261010",
+      "role": "nucleotide corpus",
+      "file": "IGVD.tar.gz",
+      "url": "https://phageapi.deepomics.org/download/phage/fasta/?datasource=IGVD",
+      "bytes": 72133411,
+      "sha256": "8ba0a1fe9fe036090612cc3f3f4772f9e18f366b0c997a4e07daf98647da284c",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phagescope_img_vr",
+      "snapshot": "official_download_page_20261010",
+      "role": "nucleotide corpus",
+      "file": "IMG_VR.tar.gz",
+      "url": "https://phageapi.deepomics.org/download/phage/fasta/?datasource=IMG_VR",
+      "bytes": 2510643057,
+      "sha256": "33e44af8deb5b427c0a52b950f72af9003e9333d98efc5c9eed4dda0740bd2d5",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phagescope_mgv",
+      "snapshot": "official_download_page_20261010",
+      "role": "nucleotide corpus",
+      "file": "MGV.tar.gz",
+      "url": "https://phageapi.deepomics.org/download/phage/fasta/?datasource=MGV",
+      "bytes": 2715186301,
+      "sha256": "b1578c1640f0aec581927017264c806a323692083d06a097a22f53aa0f2404d4",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phagescope_metavr",
+      "snapshot": "official_download_page_20261010",
+      "role": "nucleotide corpus",
+      "file": "MetaVR.tar.gz",
+      "url": "https://phageapi.deepomics.org/download/phage/fasta/?datasource=MetaVR",
+      "bytes": 3194866211,
+      "sha256": "3f950c2607ae3c18f4258e9325d987446b223511296771ad7c965d21cbae1720",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phagescope_opd",
+      "snapshot": "official_download_page_20261010",
+      "role": "nucleotide corpus",
+      "file": "OPD.tar.gz",
+      "url": "https://phageapi.deepomics.org/download/phage/fasta/?datasource=OPD",
+      "bytes": 188251212,
+      "sha256": "852e2dc331d3a8645f32c763c0ba4c6ccf496a25fb9db18b1dc14812ddfc6c3f",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phagescope_ovd",
+      "snapshot": "official_download_page_20261010",
+      "role": "nucleotide corpus",
+      "file": "OVD.tar.gz",
+      "url": "https://phageapi.deepomics.org/download/phage/fasta/?datasource=OVD",
+      "bytes": 305547755,
+      "sha256": "17f9e2986d03c7c43a9e2cd086411c70d97d0d6954ac39226fefa21b13da8de3",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phagescope_phagesdb",
+      "snapshot": "official_download_page_20261010",
+      "role": "nucleotide corpus",
+      "file": "PhagesDB.tar.gz",
+      "url": "https://phageapi.deepomics.org/download/phage/fasta/?datasource=PhagesDB",
+      "bytes": 70291428,
+      "sha256": "2540289bf3231da39f5c5f009ea586a6c279ae0b8c324042da41ee7938cfd227",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phagescope_refseq",
+      "snapshot": "official_download_page_20261010",
+      "role": "nucleotide corpus",
+      "file": "RefSeq.tar.gz",
+      "url": "https://phageapi.deepomics.org/download/phage/fasta/?datasource=RefSeq",
+      "bytes": 100718798,
+      "sha256": "8bdebe34a5cd46b91d714c63516eb964415d54d24d00546137b200c7e89e239d",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phagescope_stv",
+      "snapshot": "official_download_page_20261010",
+      "role": "nucleotide corpus",
+      "file": "STV.tar.gz",
+      "url": "https://phageapi.deepomics.org/download/phage/fasta/?datasource=STV",
+      "bytes": 29120566,
+      "sha256": "5b359e357210d4bb93fddef7f68b6185b8de5948682ad03db196f8cf43de5f20",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phagescope_svd",
+      "snapshot": "official_download_page_20261010",
+      "role": "nucleotide corpus",
+      "file": "SVD.tar.gz",
+      "url": "https://phageapi.deepomics.org/download/phage/fasta/?datasource=SVD",
+      "bytes": 24222186,
+      "sha256": "c8e0c52e2453e9843bf9fae5176161440ed4732a89e33a38bc44013c50da4f21",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phagescope_tymeflies_viral",
+      "snapshot": "official_download_page_20261010",
+      "role": "nucleotide corpus",
+      "file": "TYMEFLIES_Viral.tar.gz",
+      "url": "https://phageapi.deepomics.org/download/phage/fasta/?datasource=TYMEFLIES_Viral",
+      "bytes": 601517651,
+      "sha256": "146d203ad1a440acda7b845d962ebb5113f6d73e0fcb84738e07501958a832c1",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phagescope_temphd",
+      "snapshot": "official_download_page_20261010",
+      "role": "nucleotide corpus",
+      "file": "TemPhD.tar.gz",
+      "url": "https://phageapi.deepomics.org/download/phage/fasta/?datasource=TemPhD",
+      "bytes": 803732397,
+      "sha256": "0b9e352377c542f4b8b01da690ed6f9d8b26546211a14bd3e0d2d3ad00001c0c",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phagescope_uhgv",
+      "snapshot": "official_download_page_20261010",
+      "role": "nucleotide corpus",
+      "file": "UHGV.tar.gz",
+      "url": "https://phageapi.deepomics.org/download/phage/fasta/?datasource=UHGV",
+      "bytes": 246264844,
+      "sha256": "c492f6cf54534a153cb9cffca3c135c6cc1d14038dd8ac9aa082aecfae7ac5fa",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phagescope_urpc",
+      "snapshot": "official_download_page_20261010",
+      "role": "nucleotide corpus",
+      "file": "URPC.tar.gz",
+      "url": "https://phageapi.deepomics.org/download/phage/fasta/?datasource=URPC",
+      "bytes": 552836130,
+      "sha256": "7cc929e02c25703b0891c4c3056813a55a316f36f26a9293c2e187e52da5c8c5",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "phagescope_vmgc",
+      "snapshot": "official_download_page_20261010",
+      "role": "nucleotide corpus",
+      "file": "VMGC.tar.gz",
+      "url": "https://phageapi.deepomics.org/download/phage/fasta/?datasource=VMGC",
+      "bytes": 38463661,
+      "sha256": "ca8c650bcdc4b27b67e6bf8e179cd4e124253a029222b319264337256b9e4096",
+      "checksum_basis": "local acquisition receipt"
+    },
+    {
+      "source": "uniprot",
+      "snapshot": "2026_03",
+      "role": "benchmark functional text",
+      "file": "viral_uniprot_2026_03.tsv.gz",
+      "url": "https://rest.uniprot.org/uniprotkb/stream?query=taxonomy_id%3A10239&format=tsv&compressed=true&fields=accession%2Cid%2Creviewed%2Cprotein_name%2Corganism_id%2Corganism_name%2Cprotein_existence%2Csequence%2Cxref_refseq%2Cxref_embl%2Cxref_geneid%2Ccc_function%2Cft_domain%2Ccc_subunit%2Cgo_id%2Cversion",
+      "bytes": 199661368,
+      "sha256": "7ff093e96d7d0365af50596335c3d33085ef6e41f9dff63deb0780612d13f201",
+      "checksum_basis": "local acquisition receipt"
+    }
+  ],
+  "training_index": {
+    "split_protocol": "official_openvirus_parent_exact_v1",
+    "eligible_records": 29148888,
+    "per_source": [
+      {
+        "source": "inphared2",
+        "valid_nt": 537158233,
+        "group_count": 8660
+      },
+      {
+        "source": "metavr",
+        "valid_nt": 223004613004,
+        "group_count": 21448820
+      },
+      {
+        "source": "ncbi_refseq",
+        "valid_nt": 252349503,
+        "group_count": 13452
+      },
+      {
+        "source": "openvirus_gene",
+        "valid_nt": 1002006,
+        "group_count": 321
+      },
+      {
+        "source": "openvirus_raw",
+        "valid_nt": 15304105826,
+        "group_count": 6377790
+      },
+      {
+        "source": "phagescope",
+        "valid_nt": 10687411694,
+        "group_count": 312682
+      }
+    ],
+    "historical_sampling_sqlite_sha256": "399c399f01533d8d0bda10101945811406b0cabecd4dd9fb6d62f6c9adecdb12",
+    "historical_s3_annotation_sqlite_sha256": "751b9adb6fb47617581971f271b10fa6351638aedf5e64b325615235c243a805"
+  },
+  "base_models": [
+    {
+      "repo_id": "LucaGroup/LucaVirus-mask-step3.8M",
+      "revision": "9393e4311e630667a2523779677611246a2e427e"
+    },
+    {
+      "repo_id": "stabilityai/stable-diffusion-3.5-medium",
+      "revision": "b940f670f0eda2d07fbb75229e779da1ad11eb80"
+    }
+  ]
+}

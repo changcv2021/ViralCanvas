@@ -1,0 +1,9 @@
+{
+  "benchmark_freeze": "viralvis_bench_v2_20261206",
+  "dataset": "benchmarkanon/ViralVis-Bench",
+  "model": "benchmarkanon/ViralCanvas",
+  "revisions": {
+    "dataset": "63860b7344109896c4b1d4ded51763a8ecc900d0",
+    "model": "e0960bc34ec30f127b97d0418c313b25fc09522b"
+  }
+}

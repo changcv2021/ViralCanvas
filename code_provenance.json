@@ -1,0 +1,61 @@
+{
+  "alignment": {
+    "definition_text_sha256": "f4b267650501e7cbe5223e1578928924a583264f2ea1fcc2668e5a169109dccc",
+    "definitions": [
+      "fourier",
+      "transformer",
+      "ConditionContext",
+      "WriteAlignment"
+    ],
+    "source_module": "alignment"
+  },
+  "generator": {
+    "definition_text_sha256": "7ad172448bdf2e2686173eaadd4a02329b35a5880d235b8224ca5aa1c6aab0dd",
+    "definitions": [
+      "ImageGenerator",
+      "restore_trainable"
+    ],
+    "source_module": "image_training"
+  },
+  "image_models": {
+    "definition_text_sha256": "8fc1d2636e733ad615476c54d2f83abc9d9bc2d62c75552209f333b13bf02221",
+    "definitions": [
+      "SpatialAdapter",
+      "ConditionedBlock",
+      "DiTGenerator"
+    ],
+    "source_module": "image_models"
+  },
+  "lora": {
+    "definition_text_sha256": "e787b991c6f905fe650423a9d4e8c32cda75f2e7611b7e0c57ee9387a164274d",
+    "definitions": [
+      "LoRALinear",
+      "install_lora",
+      "dit_targets"
+    ],
+    "source_module": "lora"
+  },
+  "metrics.score": {
+    "definition_text_sha256": "ac422f443c5228bf59a17372ade35f959a32f9ca5de0404fc2d5620a73696871",
+    "definitions": [
+      "mean_ci",
+      "topology_bootstrap"
+    ]
+  },
+  "metrics.stage2_common": {
+    "definition_text_sha256": "336819bb0972a90a96a8fa012ba67e19e5ccecd101e4485b961594b17d65047f",
+    "definitions": [
+      "norm",
+      "cluster_mean"
+    ]
+  },
+  "metrics.stage2_metrics": {
+    "definition_text_sha256": "b618d566fd72307584cdf93c45b80a93def7099f46049dbc2eacb19481c85d8c",
+    "definitions": [
+      "classification",
+      "weighted_parent",
+      "family_rank",
+      "retrieval_summary"
+    ]
+  }
+}
