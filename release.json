@@ -4,6 +4,12 @@
   "model": "benchmarkanon/ViralCanvas",
   "revisions": {
     "dataset": "63860b7344109896c4b1d4ded51763a8ecc900d0",
-    "model": "e0960bc34ec30f127b97d0418c313b25fc09522b"
+    "model": "09e32535068440a2ff5e61c512a67457f36771b4"
+  },
+  "s1": {
+    "step": 37746,
+    "file": "s1/encoder.safetensors",
+    "config": "s1/config.json",
+    "sha256": "1ace1868de4fb1350a5b3bef8fc937d8d46a869c8532c0f9d1f64328d17c7ebe"
   }
 }
